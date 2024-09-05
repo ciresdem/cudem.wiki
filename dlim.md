@@ -1,5 +1,3 @@
-# dlim
-
 process various elevation datasets.
 
 ## Synopsis
