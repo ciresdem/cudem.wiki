@@ -8,7 +8,7 @@ dlim [ -acdghijnquwEJPRT [ args ] ] DATALIST,FORMAT,WEIGHT,UNCERTAINTY ...
 
 ## Description
 
-`dlim` is the elevation data processing tool using various dataset modules (Table 1). `dlim`'s native dataset format is a "datalist". A datalist is similar to an MBSystem datalist; it is a space-delineated file containing the following columns:
+`dlim` is the elevation data processing tool using various dataset modules. `dlim`'s native dataset format is a "datalist". A datalist is similar to an MBSystem datalist; it is a space-delineated file containing the following columns:
 
 ```data-path data-format data-weight data-uncertainty data-name data-source data-date data-resolution data-type data-horz data-vert data-url```
 
@@ -104,7 +104,7 @@ recursive data-structures which point to datasets (datalist, zip, fetches, etc) 
 	Print the version information
 
 
-**Table 1.** Dataset modules available in the CUDEM software tool "dlim"
+## Dataset Modules
 
 |  ***Name***  |  ***dlim dataset module code*** | ***Description*** |
 |----------------------|----------------------------------|----------------------------------|
